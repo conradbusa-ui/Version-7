@@ -1,0 +1,6 @@
+name = "fix-my-sentence"
+compatibility_date = "2024-09-23"
+pages_build_output_dir = "dist"
+
+# Secrets are set via Cloudflare dashboard or `wrangler secret put ANTHROPIC_API_KEY`
+# Do NOT store ANTHROPIC_API_KEY here — use .dev.vars for local dev only.
